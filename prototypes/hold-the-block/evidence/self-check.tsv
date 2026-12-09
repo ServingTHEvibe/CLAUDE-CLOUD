@@ -1,0 +1,49 @@
+time	2026-12-09 04:33:42
+keep	lines	0	pinned	0
+briefword	3D	unlisted
+briefword	third-person	unlisted
+briefword	a gritty	unlisted
+briefword	a big-budget action	unlisted
+checklist	L1	unlisted	-	Look: gritty big-budget action-movie night; warm gold streetlights against deep blue night shadows; rain falling and pooling on wet pavement with long light streaks; red emergency strobes reflecting in the corner store's windows; porch lanterns, painted murals, the corner store's generator glow; every figure built from shaped parts, never emoji or plain blocks.	
+checklist	L2	unlisted	-	References: none named *(guessed: values only from the genre — a 3-hit combo, a dodge with invulnerability frames, telegraphed enemy attacks, laser-sight warnings before a shot)*.	
+checklist	L3	unlisted	-	View: 3D · Camera: third-person over the right shoulder, collides with walls and pulls in for tight spaces, tightens further when aiming.	
+checklist	F1	unlisted	-	Third-person movement, sprint, dodge and a wall-aware camera	
+checklist	F2	unlisted	-	3-hit punch combo with hit detection, hit-stun and knockback	
+checklist	F3	unlisted	-	Pistol: aim, fire, reload, ammo pickups, headshots, aim assist	
+checklist	F4	unlisted	-	Three enemy kinds with telegraphed attacks: runner, shooter, brute	
+checklist	F5	unlisted	-	Family that follows, holds back during fights, and changes Dre's stance	
+checklist	F6	unlisted	-	Civilian rescues: Ms. Pearl, Junior, Rosa	
+checklist	F7	unlisted	-	One level: apartment → stairwell → courtyard → corner store, with checkpoints before each fight	
+checklist	S1	unlisted	-	close-quarters brawling · in the slice	
+checklist	S2	unlisted	-	arcade shootouts · in the slice	
+checklist	S3	unlisted	-	getting civilians out of danger · in the slice	
+checklist	S4	unlisted	-	checkpoints · in the slice	
+checklist	S5	unlisted	-	family movement (follow / hold) · in the slice	
+checklist	M1	unlisted	-	The family's apartment, rain on the windows, a ballgame on the TV.	
+checklist	M2	unlisted	-	The lights flicker and die; neighbors call across the courtyard ("Y'all lost power too?").	
+checklist	M3	unlisted	-	Dre walks to Nia's room (movement), kneels and talks to her with E (interact), then to Kev at the window, who sees men in the stairwell.	
+checklist	M4	unlisted	-	With both behind him, the door opens to the hallway: checkpoint, then the first thug comes up the stairs and the punch prompt appears.	
+checklist	C1	unlisted	-	The stairwell brawl at about one minute: three melee thugs in a tight space, each with a visible wind-up to dodge or interrupt.	
+checklist	C2	unlisted	-	The courtyard at about three minutes: two waves of gunmen whose red laser sights warn of a shot, with runners pushing Dre out of cover, while two neighbors are pinned.	
+checklist	C3	unlisted	-	The store at about six minutes: gunmen inside, then a brute with a pipe and runners storming the front while Dre gets everyone to the back door.	
+checklist	C4	unlisted	-	A death returns to the last checkpoint with that fight reset.	
+webgl	ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)
+browser	HeadlessChrome/158.0.0.0
+console	play	764	[.WebGL-0x27140034a600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+scene	play	0	title
+scene	play	1	play
+digits	log	bold 18px sans-serif	tabular	0
+digits	log	bold 34px sans-serif	tabular	0
+digits	log	bold 28px Impact, sans-serif	tabular	0
+digits	log	19px "Arial Narrow", "Helvetica Neue", Arial, sans-serif	proportional	4.546
+measure	step-time	play	0.188	5.300	34
+lane	play	stop	0.6	1227
+console	play	0	[.WebGL-0x27140034a600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels
+console	play	0	[.WebGL-0x27140034a600]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)
+uncaught	play	0
+text	play	canvas	629,572,650,583	22.5	13.24	inside	TV
+text	play	canvas	319,590,962,612	31.5	21.00	inside	...day six of the Marigold heat wave, and the grid is strain
+text	play	canvas	1188,683,1255,697	22.5	5.92	inside	Enter: skip
+screen	play	drawn
+shot	play	prototypes/hold-the-block/evidence/play.png
+not_assessed	responds	no key reached the play scene: start --keys with what leaves the title
